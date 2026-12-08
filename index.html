@@ -1,0 +1,21 @@
+<!DOCTYPE html> <!-- 宣告 HTML5 文件類型 -->
+<html lang="zh-Hant"> <!-- 設定網頁語言為繁體中文 -->
+  <head> <!-- 網頁標頭區塊開始 -->
+    <meta charset="utf-8" /> <!-- 設定字元編碼為 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 設定響應式視埠寬度與縮放比例 -->
+
+    <title>Three.js + p5.js 3D 水上平台場景（多人連線版）</title> <!-- 設定瀏覽器分頁標題 -->
+
+    <link rel="stylesheet" type="text/css" href="style.css"> <!-- 引入專案樣式表 style.css -->
+
+    <script src="libraries/p5.min.js"></script> <!-- 引入 p5.js 核心函式庫 -->
+    <script src="libraries/p5.sound.min.js"></script> <!-- 引入 p5.sound 音效函式庫 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script> <!-- 引入 Three.js r128 3D 函式庫 -->
+    <script src="https://cfchen58.synology.me:3443/mp.js"></script> <!-- 引入全班共用伺服器多人連線函式庫 mp.js -->
+  </head> <!-- 網頁標頭區塊結束 -->
+
+  <body> <!-- 網頁主體內容開始 -->
+    <script src="scene.js"></script> <!-- 先載入 Three.js 3D 場景建構腳本 scene.js -->
+    <script src="sketch.js"></script> <!-- 再載入 p5.js 主控制腳本 sketch.js -->
+  </body> <!-- 網頁主體內容結束 -->
+</html> <!-- 結束 HTML 文件 -->
